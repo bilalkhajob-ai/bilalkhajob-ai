@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Header Banner (Capsule Render — sleek Beauty Tech & AI aesthetic) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B1F3B,50:4A3F6B,100:D8A7B1&height=210&section=header&text=Bilal%20Khafifi%20Azzaoui&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Vision%20%26%20AI%20%E2%80%A2%20Beauty%20Tech%20%26%20Cosmetics%20Data&descAlignY=58&descSize=17" width="100%" alt="Bilal Khafifi Azzaoui Header"/>
+<!-- Header Banner (Custom Beauty Tech & AI SVG) -->
+<img src="assets/header.svg" width="100%" alt="Bilal Khafifi Azzaoui — Computer Vision & AI • Beauty Tech & Cosmetics Data"/>
 
 <p>
   <strong>M1 Computer Science — Vision & Intelligent Machines (VMI) @ Université Paris Cité</strong><br/>
@@ -47,9 +47,11 @@ My goal is to combine **Computer Vision, Deep Learning, and Image Processing** w
 
 | Project | Domain | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
+| **[Fashion-MNIST Deep Learning Benchmark](#)** *(coming soon on GitHub)* | Computer Vision / DL | `Python` `TensorFlow/Keras` `Matplotlib` | Compared Softmax, MLP & CNN architectures on 70k images (**89.2% test accuracy** with CNN), hyperparameter tuning & confusion matrix analysis. |
 | **[Fashion-MNIST Deep Learning Benchmark](https://github.com/bilalkhajob-ai/fashion-mnist-cnn-benchmark)** | Computer Vision / DL | `Python` `TensorFlow/Keras` `Matplotlib` | Compared Softmax, MLP & CNN architectures on 70k images (**89.20% test accuracy** with CNN), hyperparameter tuning & confusion matrix analysis. |
 | **[Pattern Recognition Engine](https://github.com/bilalkhajob-ai/projet-rf-sharvit)** | Pattern Recognition | `C++` `Make` | M1 VMI implementation from scratch of k-NN, K-Means, voting classifiers, and evaluation pipelines. |
 | **[Interactive Portfolio & Resume](https://github.com/bilalkhajob-ai/Website-Resume)** | Web / Data Portfolio | `HTML` `CSS` `JavaScript` | Personal website showcasing data science, statistics, and credit risk analytics projects. |
+| **Skin Analysis & K-Beauty AI** *(in progress)* | Beauty Tech / CV | `Python` `PyTorch` `OpenCV` `Streamlit` | Exploring skin-tone-invariant image preprocessing, skin feature classification, and K-Beauty ingredient matching. |
 
 ---
 

@@ -1,0 +1,52 @@
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B1F3B"/>
+      <stop offset="52%" stop-color="#4A3F6B"/>
+      <stop offset="100%" stop-color="#D8A7B1"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="85%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#F6D6DE" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F6D6DE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="80%" r="40%">
+      <stop offset="0%" stop-color="#6C63FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6C63FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded Background -->
+  <rect width="1200" height="240" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="240" rx="18" fill="url(#glow1)"/>
+  <rect width="1200" height="240" rx="18" fill="url(#glow2)"/>
+
+  <!-- Subtle Computer Vision / Geometric Mesh Accents -->
+  <g opacity="0.14" stroke="#FFFFFF" stroke-width="1">
+    <circle cx="1060" cy="70" r="56"/>
+    <circle cx="1060" cy="70" r="34"/>
+    <line x1="992" y1="70" x2="1128" y2="70"/>
+    <line x1="1060" y1="2" x2="1060" y2="138"/>
+    <circle cx="140" cy="170" r="46"/>
+    <circle cx="140" cy="170" r="22"/>
+  </g>
+
+  <!-- Subtle Soft Wave Bottom -->
+  <path d="M0 198 C 280 232, 540 168, 860 202 C 1020 218, 1120 208, 1200 194 L 1200 240 L 0 240 Z" fill="#FFFFFF" fill-opacity="0.08"/>
+
+  <!-- Main Title -->
+  <text x="600" y="108" text-anchor="middle" fill="#FFFFFF"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="46" font-weight="700" letter-spacing="0.5">
+    Bilal Khafifi Azzaoui
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="150" text-anchor="middle" fill="#F8E9ED"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="20" font-weight="400" letter-spacing="0.4">
+    Computer Vision &amp; AI  •  Beauty Tech &amp; Cosmetics Data
+  </text>
+
+  <!-- Accent Divider -->
+  <rect x="540" y="172" width="120" height="3" rx="1.5" fill="#F6D6DE" fill-opacity="0.85"/>
+</svg>
